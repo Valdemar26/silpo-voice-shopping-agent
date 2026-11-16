@@ -42,7 +42,7 @@ export default function App() {
       {run && (
         <>
           <p>Status: {run.status}</p>
-          <button type="button" onClick={stop} disabled={loading}>
+          <button type="button" onClick={stop} disabled={!loading}>
             Stop
           </button>
           {needsLogin && (
