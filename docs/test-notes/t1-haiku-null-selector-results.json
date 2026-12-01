@@ -1,0 +1,1016 @@
+[
+ {
+  "id": "01-add-milk",
+  "rep": 1,
+  "request": "Додай молоко",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 1012,
+   "in": 4313,
+   "out": 54,
+   "cost": 0.004583
+  }
+ },
+ {
+  "id": "01-add-milk",
+  "rep": 2,
+  "request": "Додай молоко",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 796,
+   "in": 4313,
+   "out": 54,
+   "cost": 0.004583
+  }
+ },
+ {
+  "id": "01-add-milk",
+  "rep": 3,
+  "request": "Додай молоко",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 818,
+   "in": 4313,
+   "out": 54,
+   "cost": 0.004583
+  }
+ },
+ {
+  "id": "02-add-bread",
+  "rep": 1,
+  "request": "Купи хліб",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 700,
+   "in": 4313,
+   "out": 54,
+   "cost": 0.004583
+  }
+ },
+ {
+  "id": "02-add-bread",
+  "rep": 2,
+  "request": "Купи хліб",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 739,
+   "in": 4313,
+   "out": 54,
+   "cost": 0.004583
+  }
+ },
+ {
+  "id": "02-add-bread",
+  "rep": 3,
+  "request": "Купи хліб",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 663,
+   "in": 4313,
+   "out": 54,
+   "cost": 0.004583
+  }
+ },
+ {
+  "id": "03-add-eggs",
+  "rep": 1,
+  "request": "Мені потрібні яйця",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 707,
+   "in": 4317,
+   "out": 54,
+   "cost": 0.004587
+  }
+ },
+ {
+  "id": "03-add-eggs",
+  "rep": 2,
+  "request": "Мені потрібні яйця",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 700,
+   "in": 4317,
+   "out": 54,
+   "cost": 0.004587
+  }
+ },
+ {
+  "id": "03-add-eggs",
+  "rep": 3,
+  "request": "Мені потрібні яйця",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 704,
+   "in": 4317,
+   "out": 54,
+   "cost": 0.004587
+  }
+ },
+ {
+  "id": "04-qty-milk-2",
+  "rep": 1,
+  "request": "два літри молока",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 782,
+   "in": 4312,
+   "out": 54,
+   "cost": 0.004582
+  }
+ },
+ {
+  "id": "04-qty-milk-2",
+  "rep": 2,
+  "request": "два літри молока",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 781,
+   "in": 4312,
+   "out": 54,
+   "cost": 0.004582
+  }
+ },
+ {
+  "id": "04-qty-milk-2",
+  "rep": 3,
+  "request": "два літри молока",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 763,
+   "in": 4312,
+   "out": 54,
+   "cost": 0.004582
+  }
+ },
+ {
+  "id": "05-qty-eggs-3",
+  "rep": 1,
+  "request": "три яйця",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 780,
+   "in": 4311,
+   "out": 54,
+   "cost": 0.004581
+  }
+ },
+ {
+  "id": "05-qty-eggs-3",
+  "rep": 2,
+  "request": "три яйця",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 827,
+   "in": 4311,
+   "out": 54,
+   "cost": 0.004581
+  }
+ },
+ {
+  "id": "05-qty-eggs-3",
+  "rep": 3,
+  "request": "три яйця",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 788,
+   "in": 4311,
+   "out": 54,
+   "cost": 0.004581
+  }
+ },
+ {
+  "id": "06-discount-milk-skip-first",
+  "rep": 1,
+  "request": "хочу молоко по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 738,
+   "in": 4316,
+   "out": 60,
+   "cost": 0.004616
+  }
+ },
+ {
+  "id": "06-discount-milk-skip-first",
+  "rep": 2,
+  "request": "хочу молоко по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 774,
+   "in": 4316,
+   "out": 60,
+   "cost": 0.004616
+  }
+ },
+ {
+  "id": "06-discount-milk-skip-first",
+  "rep": 3,
+  "request": "хочу молоко по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 774,
+   "in": 4316,
+   "out": 60,
+   "cost": 0.004616
+  }
+ },
+ {
+  "id": "07-discount-cheese-first-already",
+  "rep": 1,
+  "request": "купи сир по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 758,
+   "in": 4314,
+   "out": 59,
+   "cost": 0.004609
+  }
+ },
+ {
+  "id": "07-discount-cheese-first-already",
+  "rep": 2,
+  "request": "купи сир по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 736,
+   "in": 4314,
+   "out": 59,
+   "cost": 0.004609
+  }
+ },
+ {
+  "id": "07-discount-cheese-first-already",
+  "rep": 3,
+  "request": "купи сир по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 766,
+   "in": 4314,
+   "out": 59,
+   "cost": 0.004609
+  }
+ },
+ {
+  "id": "08-regression-buckwheat-candybar",
+  "rep": 1,
+  "request": "гречка по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 752,
+   "in": 4313,
+   "out": 60,
+   "cost": 0.004613
+  }
+ },
+ {
+  "id": "08-regression-buckwheat-candybar",
+  "rep": 2,
+  "request": "гречка по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 746,
+   "in": 4313,
+   "out": 60,
+   "cost": 0.004613
+  }
+ },
+ {
+  "id": "08-regression-buckwheat-candybar",
+  "rep": 3,
+  "request": "гречка по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 757,
+   "in": 4313,
+   "out": 60,
+   "cost": 0.004613
+  }
+ },
+ {
+  "id": "09-regression-pizza-empty-search",
+  "rep": 1,
+  "request": "Піца Сільпо 4 сири",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 830,
+   "in": 4320,
+   "out": 58,
+   "cost": 0.00461
+  }
+ },
+ {
+  "id": "09-regression-pizza-empty-search",
+  "rep": 2,
+  "request": "Піца Сільпо 4 сири",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 816,
+   "in": 4320,
+   "out": 58,
+   "cost": 0.00461
+  }
+ },
+ {
+  "id": "09-regression-pizza-empty-search",
+  "rep": 3,
+  "request": "Піца Сільпо 4 сири",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 843,
+   "in": 4320,
+   "out": 58,
+   "cost": 0.00461
+  }
+ },
+ {
+  "id": "10-empty-no-product",
+  "rep": 1,
+  "request": "Дякую, це все, більше нічого не треба",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 630,
+   "in": 4323,
+   "out": 33,
+   "cost": 0.004488
+  }
+ },
+ {
+  "id": "10-empty-no-product",
+  "rep": 2,
+  "request": "Дякую, це все, більше нічого не треба",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 615,
+   "in": 4323,
+   "out": 33,
+   "cost": 0.004488
+  }
+ },
+ {
+  "id": "10-empty-no-product",
+  "rep": 3,
+  "request": "Дякую, це все, більше нічого не треба",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 615,
+   "in": 4323,
+   "out": 33,
+   "cost": 0.004488
+  }
+ },
+ {
+  "id": "11-replace-milk-to-kefir",
+  "rep": 1,
+  "request": "Заміни молоко на кефір",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 848,
+   "in": 4318,
+   "out": 62,
+   "cost": 0.004628
+  }
+ },
+ {
+  "id": "11-replace-milk-to-kefir",
+  "rep": 2,
+  "request": "Заміни молоко на кефір",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 876,
+   "in": 4318,
+   "out": 62,
+   "cost": 0.004628
+  }
+ },
+ {
+  "id": "11-replace-milk-to-kefir",
+  "rep": 3,
+  "request": "Заміни молоко на кефір",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 855,
+   "in": 4318,
+   "out": 62,
+   "cost": 0.004628
+  }
+ },
+ {
+  "id": "12-replace-cashew-vague-no-salt",
+  "rep": 1,
+  "request": "Замініть кеш'ю на щось без солі",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 862,
+   "in": 4323,
+   "out": 65,
+   "cost": 0.004648
+  }
+ },
+ {
+  "id": "12-replace-cashew-vague-no-salt",
+  "rep": 2,
+  "request": "Замініть кеш'ю на щось без солі",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 841,
+   "in": 4323,
+   "out": 68,
+   "cost": 0.004663
+  }
+ },
+ {
+  "id": "12-replace-cashew-vague-no-salt",
+  "rep": 3,
+  "request": "Замініть кеш'ю на щось без солі",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 865,
+   "in": 4323,
+   "out": 68,
+   "cost": 0.004663
+  }
+ },
+ {
+  "id": "13-replace-discount-bread-to-milk",
+  "rep": 1,
+  "request": "Заміни хліб на молоко по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 922,
+   "in": 4321,
+   "out": 68,
+   "cost": 0.004661
+  }
+ },
+ {
+  "id": "13-replace-discount-bread-to-milk",
+  "rep": 2,
+  "request": "Заміни хліб на молоко по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 979,
+   "in": 4321,
+   "out": 68,
+   "cost": 0.004661
+  }
+ },
+ {
+  "id": "13-replace-discount-bread-to-milk",
+  "rep": 3,
+  "request": "Заміни хліб на молоко по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 1024,
+   "in": 4321,
+   "out": 68,
+   "cost": 0.004661
+  }
+ },
+ {
+  "id": "14-replace-target-not-in-cart-boundary",
+  "rep": 1,
+  "request": "Заміни авокадо на банан",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 921,
+   "in": 4318,
+   "out": 62,
+   "cost": 0.004628
+  }
+ },
+ {
+  "id": "14-replace-target-not-in-cart-boundary",
+  "rep": 2,
+  "request": "Заміни авокадо на банан",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 943,
+   "in": 4318,
+   "out": 62,
+   "cost": 0.004628
+  }
+ },
+ {
+  "id": "14-replace-target-not-in-cart-boundary",
+  "rep": 3,
+  "request": "Заміни авокадо на банан",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 936,
+   "in": 4318,
+   "out": 62,
+   "cost": 0.004628
+  }
+ },
+ {
+  "id": "15-discount-bread-none-available",
+  "rep": 1,
+  "request": "Хочу хліб по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 869,
+   "in": 4317,
+   "out": 60,
+   "cost": 0.004617
+  }
+ },
+ {
+  "id": "15-discount-bread-none-available",
+  "rep": 2,
+  "request": "Хочу хліб по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 841,
+   "in": 4317,
+   "out": 60,
+   "cost": 0.004617
+  }
+ },
+ {
+  "id": "15-discount-bread-none-available",
+  "rep": 3,
+  "request": "Хочу хліб по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 835,
+   "in": 4317,
+   "out": 60,
+   "cost": 0.004617
+  }
+ },
+ {
+  "id": "16-discount-eggs-none-available",
+  "rep": 1,
+  "request": "Купи яйця по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 837,
+   "in": 4316,
+   "out": 60,
+   "cost": 0.004616
+  }
+ },
+ {
+  "id": "16-discount-eggs-none-available",
+  "rep": 2,
+  "request": "Купи яйця по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 864,
+   "in": 4316,
+   "out": 60,
+   "cost": 0.004616
+  }
+ },
+ {
+  "id": "16-discount-eggs-none-available",
+  "rep": 3,
+  "request": "Купи яйця по акції",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 882,
+   "in": 4316,
+   "out": 60,
+   "cost": 0.004616
+  }
+ },
+ {
+  "id": "17-anomaly-outlier-whiskey",
+  "rep": 1,
+  "request": "Хочу віскі",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 757,
+   "in": 4314,
+   "out": 54,
+   "cost": 0.004584
+  }
+ },
+ {
+  "id": "17-anomaly-outlier-whiskey",
+  "rep": 2,
+  "request": "Хочу віскі",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 817,
+   "in": 4314,
+   "out": 54,
+   "cost": 0.004584
+  }
+ },
+ {
+  "id": "17-anomaly-outlier-whiskey",
+  "rep": 3,
+  "request": "Хочу віскі",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 735,
+   "in": 4314,
+   "out": 54,
+   "cost": 0.004584
+  }
+ },
+ {
+  "id": "18-anomaly-boundary-not-triggered",
+  "rep": 1,
+  "request": "Хочу кави",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 767,
+   "in": 4313,
+   "out": 53,
+   "cost": 0.004578
+  }
+ },
+ {
+  "id": "18-anomaly-boundary-not-triggered",
+  "rep": 2,
+  "request": "Хочу кави",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 746,
+   "in": 4313,
+   "out": 53,
+   "cost": 0.004578
+  }
+ },
+ {
+  "id": "18-anomaly-boundary-not-triggered",
+  "rep": 3,
+  "request": "Хочу кави",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 763,
+   "in": 4313,
+   "out": 53,
+   "cost": 0.004578
+  }
+ },
+ {
+  "id": "19-multi-milk-eggs-bread",
+  "rep": 1,
+  "request": "два молока, три яйця і хліб",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 1102,
+   "in": 4319,
+   "out": 128,
+   "cost": 0.004959
+  }
+ },
+ {
+  "id": "19-multi-milk-eggs-bread",
+  "rep": 2,
+  "request": "два молока, три яйця і хліб",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 1115,
+   "in": 4319,
+   "out": 128,
+   "cost": 0.004959
+  }
+ },
+ {
+  "id": "19-multi-milk-eggs-bread",
+  "rep": 3,
+  "request": "два молока, три яйця і хліб",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 1104,
+   "in": 4319,
+   "out": 128,
+   "cost": 0.004959
+  }
+ },
+ {
+  "id": "20-multi-eggs-beer-bread-real",
+  "rep": 1,
+  "request": "три яйця, пляшку пива і хліб",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 1470,
+   "in": 4322,
+   "out": 128,
+   "cost": 0.004962
+  }
+ },
+ {
+  "id": "20-multi-eggs-beer-bread-real",
+  "rep": 2,
+  "request": "три яйця, пляшку пива і хліб",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 1433,
+   "in": 4322,
+   "out": 128,
+   "cost": 0.004962
+  }
+ },
+ {
+  "id": "20-multi-eggs-beer-bread-real",
+  "rep": 3,
+  "request": "три яйця, пляшку пива і хліб",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 1434,
+   "in": 4322,
+   "out": 128,
+   "cost": 0.004962
+  }
+ },
+ {
+  "id": "21-multi-yogurt-candy-real",
+  "rep": 1,
+  "request": "п'ять йогуртів і пачку цукерок",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 1025,
+   "in": 4324,
+   "out": 99,
+   "cost": 0.004819
+  }
+ },
+ {
+  "id": "21-multi-yogurt-candy-real",
+  "rep": 2,
+  "request": "п'ять йогуртів і пачку цукерок",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 953,
+   "in": 4324,
+   "out": 99,
+   "cost": 0.004819
+  }
+ },
+ {
+  "id": "21-multi-yogurt-candy-real",
+  "rep": 3,
+  "request": "п'ять йогуртів і пачку цукерок",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 959,
+   "in": 4324,
+   "out": 99,
+   "cost": 0.004819
+  }
+ },
+ {
+  "id": "22-relevance-rice-pudding-first",
+  "rep": 1,
+  "request": "хочу рис",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 757,
+   "in": 4312,
+   "out": 53,
+   "cost": 0.004577
+  }
+ },
+ {
+  "id": "22-relevance-rice-pudding-first",
+  "rep": 2,
+  "request": "хочу рис",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 730,
+   "in": 4312,
+   "out": 53,
+   "cost": 0.004577
+  }
+ },
+ {
+  "id": "22-relevance-rice-pudding-first",
+  "rep": 3,
+  "request": "хочу рис",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 702,
+   "in": 4312,
+   "out": 53,
+   "cost": 0.004577
+  }
+ },
+ {
+  "id": "23-relevance-raspberry-chocolate-first",
+  "rep": 1,
+  "request": "хочу малину",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 798,
+   "in": 4312,
+   "out": 53,
+   "cost": 0.004577
+  }
+ },
+ {
+  "id": "23-relevance-raspberry-chocolate-first",
+  "rep": 2,
+  "request": "хочу малину",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 770,
+   "in": 4312,
+   "out": 53,
+   "cost": 0.004577
+  }
+ },
+ {
+  "id": "23-relevance-raspberry-chocolate-first",
+  "rep": 3,
+  "request": "хочу малину",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 786,
+   "in": 4312,
+   "out": 53,
+   "cost": 0.004577
+  }
+ },
+ {
+  "id": "31-stt-beer-nuts-segmentation",
+  "rep": 1,
+  "request": "хочу якийсь пивасік і горішки",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 968,
+   "in": 4322,
+   "out": 97,
+   "cost": 0.004807
+  }
+ },
+ {
+  "id": "31-stt-beer-nuts-segmentation",
+  "rep": 2,
+  "request": "хочу якийсь пивасік і горішки",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 825,
+   "in": 4322,
+   "out": 74,
+   "cost": 0.004692
+  }
+ },
+ {
+  "id": "31-stt-beer-nuts-segmentation",
+  "rep": 3,
+  "request": "хочу якийсь пивасік і горішки",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 958,
+   "in": 4322,
+   "out": 97,
+   "cost": 0.004807
+  }
+ },
+ {
+  "id": "32-stt-filler-words-politeness",
+  "rep": 1,
+  "request": "Я б хотів, можливо, молоко, а також хліб",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 962,
+   "in": 4327,
+   "out": 97,
+   "cost": 0.004812
+  }
+ },
+ {
+  "id": "32-stt-filler-words-politeness",
+  "rep": 2,
+  "request": "Я б хотів, можливо, молоко, а також хліб",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 982,
+   "in": 4327,
+   "out": 97,
+   "cost": 0.004812
+  }
+ },
+ {
+  "id": "32-stt-filler-words-politeness",
+  "rep": 3,
+  "request": "Я б хотів, можливо, молоко, а також хліб",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 977,
+   "in": 4327,
+   "out": 97,
+   "cost": 0.004812
+  }
+ },
+ {
+  "id": "33-stt-yogurt-gum-live-verified",
+  "rep": 1,
+  "request": "два йогурти і жуйку",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 1020,
+   "in": 4317,
+   "out": 81,
+   "cost": 0.004722
+  }
+ },
+ {
+  "id": "33-stt-yogurt-gum-live-verified",
+  "rep": 2,
+  "request": "два йогурти і жуйку",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 1095,
+   "in": 4317,
+   "out": 99,
+   "cost": 0.004812
+  }
+ },
+ {
+  "id": "33-stt-yogurt-gum-live-verified",
+  "rep": 3,
+  "request": "два йогурти і жуйку",
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 1114,
+   "in": 4317,
+   "out": 99,
+   "cost": 0.004812
+  }
+ }
+]

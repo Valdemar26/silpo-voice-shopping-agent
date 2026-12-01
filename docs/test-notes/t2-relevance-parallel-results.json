@@ -1,0 +1,1498 @@
+[
+ {
+  "summary": {
+   "mode": "sequential",
+   "n": 1,
+   "wallMs": 14289,
+   "httpAttempts": 25,
+   "statusCounts": {
+    "200": 25
+   },
+   "failedCalls": 0,
+   "verdictMismatchVsJournal": [],
+   "perCallMs": {
+    "min": 512,
+    "median": 571,
+    "max": 693
+   },
+   "minRequestsRemaining": 9999,
+   "minInputTokensRemaining": 9999000
+  },
+  "results": [
+   {
+    "itemKey": "0:молоко",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 693
+   },
+   {
+    "itemKey": "1:хліб",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 560
+   },
+   {
+    "itemKey": "2:яйця",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 529
+   },
+   {
+    "itemKey": "3:кефір",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 599
+   },
+   {
+    "itemKey": "4:сметана",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 518
+   },
+   {
+    "itemKey": "5:масло",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 512
+   },
+   {
+    "itemKey": "6:сир твердий",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 516
+   },
+   {
+    "itemKey": "7:йогурт",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 522
+   },
+   {
+    "itemKey": "8:рис",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 558
+   },
+   {
+    "itemKey": "9:гречка",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 589
+   },
+   {
+    "itemKey": "10:макарони",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 571
+   },
+   {
+    "itemKey": "11:борошно",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 614
+   },
+   {
+    "itemKey": "12:цукор",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 524
+   },
+   {
+    "itemKey": "13:сіль",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 587
+   },
+   {
+    "itemKey": "14:олія",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 584
+   },
+   {
+    "itemKey": "15:кетчуп",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 627
+   },
+   {
+    "itemKey": "16:майонез",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 553
+   },
+   {
+    "itemKey": "17:чай",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 595
+   },
+   {
+    "itemKey": "18:кава",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 626
+   },
+   {
+    "itemKey": "19:печиво",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 531
+   },
+   {
+    "itemKey": "20:банани",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 597
+   },
+   {
+    "itemKey": "21:яблука",
+    "ok": true,
+    "reason": "not_relevant",
+    "matchesJournal": true,
+    "ms": 596
+   },
+   {
+    "itemKey": "22:картопля",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 630
+   },
+   {
+    "itemKey": "23:цибуля",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 541
+   },
+   {
+    "itemKey": "24:морква",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 514
+   }
+  ],
+  "attempts": [
+   {
+    "status": 200,
+    "ms": 664,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 558,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 527,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 597,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 515,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 510,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 514,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 520,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 554,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 586,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 569,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 613,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 521,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 585,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 582,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 625,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 552,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 594,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 624,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 529,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 596,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 594,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 629,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 540,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 511,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   }
+  ]
+ },
+ {
+  "summary": {
+   "mode": "parallel",
+   "n": 1,
+   "wallMs": 724,
+   "httpAttempts": 25,
+   "statusCounts": {
+    "200": 25
+   },
+   "failedCalls": 0,
+   "verdictMismatchVsJournal": [],
+   "perCallMs": {
+    "min": 565,
+    "median": 653,
+    "max": 724
+   },
+   "minRequestsRemaining": 9988,
+   "minInputTokensRemaining": 9988000
+  },
+  "results": [
+   {
+    "itemKey": "0:молоко",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 565
+   },
+   {
+    "itemKey": "1:хліб",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 676
+   },
+   {
+    "itemKey": "2:яйця",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 598
+   },
+   {
+    "itemKey": "3:кефір",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 587
+   },
+   {
+    "itemKey": "4:сметана",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 599
+   },
+   {
+    "itemKey": "5:масло",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 594
+   },
+   {
+    "itemKey": "6:сир твердий",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 576
+   },
+   {
+    "itemKey": "7:йогурт",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 620
+   },
+   {
+    "itemKey": "8:рис",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 653
+   },
+   {
+    "itemKey": "9:гречка",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 669
+   },
+   {
+    "itemKey": "10:макарони",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 716
+   },
+   {
+    "itemKey": "11:борошно",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 703
+   },
+   {
+    "itemKey": "12:цукор",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 614
+   },
+   {
+    "itemKey": "13:сіль",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 707
+   },
+   {
+    "itemKey": "14:олія",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 689
+   },
+   {
+    "itemKey": "15:кетчуп",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 675
+   },
+   {
+    "itemKey": "16:майонез",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 668
+   },
+   {
+    "itemKey": "17:чай",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 695
+   },
+   {
+    "itemKey": "18:кава",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 620
+   },
+   {
+    "itemKey": "19:печиво",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 640
+   },
+   {
+    "itemKey": "20:банани",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 724
+   },
+   {
+    "itemKey": "21:яблука",
+    "ok": true,
+    "reason": "not_relevant",
+    "matchesJournal": true,
+    "ms": 692
+   },
+   {
+    "itemKey": "22:картопля",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 707
+   },
+   {
+    "itemKey": "23:цибуля",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 629
+   },
+   {
+    "itemKey": "24:морква",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 640
+   }
+  ],
+  "attempts": [
+   {
+    "status": 200,
+    "ms": 560,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 568,
+    "retryAfter": null,
+    "reqRemaining": "9998",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 580,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 586,
+    "retryAfter": null,
+    "reqRemaining": "9997",
+    "inRemaining": "9998000"
+   },
+   {
+    "status": 200,
+    "ms": 591,
+    "retryAfter": null,
+    "reqRemaining": "9997",
+    "inRemaining": "9996000"
+   },
+   {
+    "status": 200,
+    "ms": 593,
+    "retryAfter": null,
+    "reqRemaining": "9997",
+    "inRemaining": "9997000"
+   },
+   {
+    "status": 200,
+    "ms": 604,
+    "retryAfter": null,
+    "reqRemaining": "9996",
+    "inRemaining": "9997000"
+   },
+   {
+    "status": 200,
+    "ms": 611,
+    "retryAfter": null,
+    "reqRemaining": "9996",
+    "inRemaining": "9997000"
+   },
+   {
+    "status": 200,
+    "ms": 609,
+    "retryAfter": null,
+    "reqRemaining": "9997",
+    "inRemaining": "9997000"
+   },
+   {
+    "status": 200,
+    "ms": 616,
+    "retryAfter": null,
+    "reqRemaining": "9994",
+    "inRemaining": "9996000"
+   },
+   {
+    "status": 200,
+    "ms": 626,
+    "retryAfter": null,
+    "reqRemaining": "9989",
+    "inRemaining": "9995000"
+   },
+   {
+    "status": 200,
+    "ms": 629,
+    "retryAfter": null,
+    "reqRemaining": "9993",
+    "inRemaining": "9994000"
+   },
+   {
+    "status": 200,
+    "ms": 643,
+    "retryAfter": null,
+    "reqRemaining": "9995",
+    "inRemaining": "9995000"
+   },
+   {
+    "status": 200,
+    "ms": 656,
+    "retryAfter": null,
+    "reqRemaining": "9988",
+    "inRemaining": "9993000"
+   },
+   {
+    "status": 200,
+    "ms": 659,
+    "retryAfter": null,
+    "reqRemaining": "9996",
+    "inRemaining": "9995000"
+   },
+   {
+    "status": 200,
+    "ms": 664,
+    "retryAfter": null,
+    "reqRemaining": "9991",
+    "inRemaining": "9992000"
+   },
+   {
+    "status": 200,
+    "ms": 670,
+    "retryAfter": null,
+    "reqRemaining": "9992",
+    "inRemaining": "9991000"
+   },
+   {
+    "status": 200,
+    "ms": 678,
+    "retryAfter": null,
+    "reqRemaining": "9996",
+    "inRemaining": "9988000"
+   },
+   {
+    "status": 200,
+    "ms": 680,
+    "retryAfter": null,
+    "reqRemaining": "9994",
+    "inRemaining": "9994000"
+   },
+   {
+    "status": 200,
+    "ms": 684,
+    "retryAfter": null,
+    "reqRemaining": "9990",
+    "inRemaining": "9994000"
+   },
+   {
+    "status": 200,
+    "ms": 693,
+    "retryAfter": null,
+    "reqRemaining": "9992",
+    "inRemaining": "9989000"
+   },
+   {
+    "status": 200,
+    "ms": 693,
+    "retryAfter": null,
+    "reqRemaining": "9992",
+    "inRemaining": "9988000"
+   },
+   {
+    "status": 200,
+    "ms": 697,
+    "retryAfter": null,
+    "reqRemaining": "9988",
+    "inRemaining": "9990000"
+   },
+   {
+    "status": 200,
+    "ms": 707,
+    "retryAfter": null,
+    "reqRemaining": "9996",
+    "inRemaining": "9990000"
+   },
+   {
+    "status": 200,
+    "ms": 711,
+    "retryAfter": null,
+    "reqRemaining": "9988",
+    "inRemaining": "9988000"
+   }
+  ]
+ },
+ {
+  "summary": {
+   "mode": "sequential",
+   "n": 2,
+   "wallMs": 14341,
+   "httpAttempts": 25,
+   "statusCounts": {
+    "200": 25
+   },
+   "failedCalls": 0,
+   "verdictMismatchVsJournal": [],
+   "perCallMs": {
+    "min": 505,
+    "median": 575,
+    "max": 707
+   },
+   "minRequestsRemaining": 9999,
+   "minInputTokensRemaining": 9999000
+  },
+  "results": [
+   {
+    "itemKey": "0:молоко",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 575
+   },
+   {
+    "itemKey": "1:хліб",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 614
+   },
+   {
+    "itemKey": "2:яйця",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 615
+   },
+   {
+    "itemKey": "3:кефір",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 528
+   },
+   {
+    "itemKey": "4:сметана",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 536
+   },
+   {
+    "itemKey": "5:масло",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 523
+   },
+   {
+    "itemKey": "6:сир твердий",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 510
+   },
+   {
+    "itemKey": "7:йогурт",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 518
+   },
+   {
+    "itemKey": "8:рис",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 575
+   },
+   {
+    "itemKey": "9:гречка",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 601
+   },
+   {
+    "itemKey": "10:макарони",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 505
+   },
+   {
+    "itemKey": "11:борошно",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 590
+   },
+   {
+    "itemKey": "12:цукор",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 519
+   },
+   {
+    "itemKey": "13:сіль",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 593
+   },
+   {
+    "itemKey": "14:олія",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 608
+   },
+   {
+    "itemKey": "15:кетчуп",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 607
+   },
+   {
+    "itemKey": "16:майонез",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 568
+   },
+   {
+    "itemKey": "17:чай",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 618
+   },
+   {
+    "itemKey": "18:кава",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 619
+   },
+   {
+    "itemKey": "19:печиво",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 523
+   },
+   {
+    "itemKey": "20:банани",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 619
+   },
+   {
+    "itemKey": "21:яблука",
+    "ok": true,
+    "reason": "not_relevant",
+    "matchesJournal": true,
+    "ms": 707
+   },
+   {
+    "itemKey": "22:картопля",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 595
+   },
+   {
+    "itemKey": "23:цибуля",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 542
+   },
+   {
+    "itemKey": "24:морква",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 534
+   }
+  ],
+  "attempts": [
+   {
+    "status": 200,
+    "ms": 574,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 612,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 614,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 527,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 535,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 522,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 508,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 514,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 573,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 600,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 501,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 589,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 517,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 591,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 606,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 606,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 567,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 617,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 618,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 521,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 617,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 705,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 594,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 540,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 531,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   }
+  ]
+ },
+ {
+  "summary": {
+   "mode": "parallel",
+   "n": 2,
+   "wallMs": 808,
+   "httpAttempts": 25,
+   "statusCounts": {
+    "200": 25
+   },
+   "failedCalls": 0,
+   "verdictMismatchVsJournal": [],
+   "perCallMs": {
+    "min": 644,
+    "median": 739,
+    "max": 808
+   },
+   "minRequestsRemaining": 9987,
+   "minInputTokensRemaining": 9987000
+  },
+  "results": [
+   {
+    "itemKey": "0:молоко",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 644
+   },
+   {
+    "itemKey": "1:хліб",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 750
+   },
+   {
+    "itemKey": "2:яйця",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 661
+   },
+   {
+    "itemKey": "3:кефір",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 727
+   },
+   {
+    "itemKey": "4:сметана",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 684
+   },
+   {
+    "itemKey": "5:масло",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 662
+   },
+   {
+    "itemKey": "6:сир твердий",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 684
+   },
+   {
+    "itemKey": "7:йогурт",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 684
+   },
+   {
+    "itemKey": "8:рис",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 745
+   },
+   {
+    "itemKey": "9:гречка",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 767
+   },
+   {
+    "itemKey": "10:макарони",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 693
+   },
+   {
+    "itemKey": "11:борошно",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 742
+   },
+   {
+    "itemKey": "12:цукор",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 749
+   },
+   {
+    "itemKey": "13:сіль",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 789
+   },
+   {
+    "itemKey": "14:олія",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 749
+   },
+   {
+    "itemKey": "15:кетчуп",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 739
+   },
+   {
+    "itemKey": "16:майонез",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 767
+   },
+   {
+    "itemKey": "17:чай",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 789
+   },
+   {
+    "itemKey": "18:кава",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 730
+   },
+   {
+    "itemKey": "19:печиво",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 726
+   },
+   {
+    "itemKey": "20:банани",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 808
+   },
+   {
+    "itemKey": "21:яблука",
+    "ok": true,
+    "reason": "not_relevant",
+    "matchesJournal": true,
+    "ms": 803
+   },
+   {
+    "itemKey": "22:картопля",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 808
+   },
+   {
+    "itemKey": "23:цибуля",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 712
+   },
+   {
+    "itemKey": "24:морква",
+    "ok": true,
+    "reason": "ok",
+    "matchesJournal": true,
+    "ms": 726
+   }
+  ],
+  "attempts": [
+   {
+    "status": 200,
+    "ms": 635,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 649,
+    "retryAfter": null,
+    "reqRemaining": "9998",
+    "inRemaining": "9998000"
+   },
+   {
+    "status": 200,
+    "ms": 651,
+    "retryAfter": null,
+    "reqRemaining": "9999",
+    "inRemaining": "9999000"
+   },
+   {
+    "status": 200,
+    "ms": 667,
+    "retryAfter": null,
+    "reqRemaining": "9998",
+    "inRemaining": "9998000"
+   },
+   {
+    "status": 200,
+    "ms": 673,
+    "retryAfter": null,
+    "reqRemaining": "9995",
+    "inRemaining": "9997000"
+   },
+   {
+    "status": 200,
+    "ms": 674,
+    "retryAfter": null,
+    "reqRemaining": "9997",
+    "inRemaining": "9998000"
+   },
+   {
+    "status": 200,
+    "ms": 683,
+    "retryAfter": null,
+    "reqRemaining": "9995",
+    "inRemaining": "9997000"
+   },
+   {
+    "status": 200,
+    "ms": 696,
+    "retryAfter": null,
+    "reqRemaining": "9990",
+    "inRemaining": "9998000"
+   },
+   {
+    "status": 200,
+    "ms": 710,
+    "retryAfter": null,
+    "reqRemaining": "9988",
+    "inRemaining": "9997000"
+   },
+   {
+    "status": 200,
+    "ms": 712,
+    "retryAfter": null,
+    "reqRemaining": "9991",
+    "inRemaining": "9995000"
+   },
+   {
+    "status": 200,
+    "ms": 718,
+    "retryAfter": null,
+    "reqRemaining": "9987",
+    "inRemaining": "9995000"
+   },
+   {
+    "status": 200,
+    "ms": 716,
+    "retryAfter": null,
+    "reqRemaining": "9994",
+    "inRemaining": "9998000"
+   },
+   {
+    "status": 200,
+    "ms": 726,
+    "retryAfter": null,
+    "reqRemaining": "9995",
+    "inRemaining": "9994000"
+   },
+   {
+    "status": 200,
+    "ms": 730,
+    "retryAfter": null,
+    "reqRemaining": "9996",
+    "inRemaining": "9997000"
+   },
+   {
+    "status": 200,
+    "ms": 735,
+    "retryAfter": null,
+    "reqRemaining": "9998",
+    "inRemaining": "9990000"
+   },
+   {
+    "status": 200,
+    "ms": 735,
+    "retryAfter": null,
+    "reqRemaining": "9996",
+    "inRemaining": "9992000"
+   },
+   {
+    "status": 200,
+    "ms": 736,
+    "retryAfter": null,
+    "reqRemaining": "9989",
+    "inRemaining": "9993000"
+   },
+   {
+    "status": 200,
+    "ms": 742,
+    "retryAfter": null,
+    "reqRemaining": "9996",
+    "inRemaining": "9997000"
+   },
+   {
+    "status": 200,
+    "ms": 753,
+    "retryAfter": null,
+    "reqRemaining": "9992",
+    "inRemaining": "9989000"
+   },
+   {
+    "status": 200,
+    "ms": 757,
+    "retryAfter": null,
+    "reqRemaining": "9997",
+    "inRemaining": "9994000"
+   },
+   {
+    "status": 200,
+    "ms": 774,
+    "retryAfter": null,
+    "reqRemaining": "9995",
+    "inRemaining": "9991000"
+   },
+   {
+    "status": 200,
+    "ms": 776,
+    "retryAfter": null,
+    "reqRemaining": "9997",
+    "inRemaining": "9990000"
+   },
+   {
+    "status": 200,
+    "ms": 789,
+    "retryAfter": null,
+    "reqRemaining": "9993",
+    "inRemaining": "9988000"
+   },
+   {
+    "status": 200,
+    "ms": 793,
+    "retryAfter": null,
+    "reqRemaining": "9992",
+    "inRemaining": "9987000"
+   },
+   {
+    "status": 200,
+    "ms": 793,
+    "retryAfter": null,
+    "reqRemaining": "9989",
+    "inRemaining": "9988000"
+   }
+  ]
+ }
+]

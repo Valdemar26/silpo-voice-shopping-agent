@@ -1,0 +1,400 @@
+[
+ {
+  "id": "12-replace-cashew-vague-no-salt",
+  "rep": 1,
+  "request": "Замініть кеш'ю на щось без солі",
+  "Opus 5": {
+   "pass": true,
+   "fails": [],
+   "ms": 2806,
+   "in": 2144,
+   "out": 72,
+   "cost": 0.01252
+  },
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 956,
+   "in": 4323,
+   "out": 68,
+   "cost": 0.004663
+  }
+ },
+ {
+  "id": "12-replace-cashew-vague-no-salt",
+  "rep": 2,
+  "request": "Замініть кеш'ю на щось без солі",
+  "Opus 5": {
+   "pass": true,
+   "fails": [],
+   "ms": 2579,
+   "in": 2144,
+   "out": 72,
+   "cost": 0.01252
+  },
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 1002,
+   "in": 4323,
+   "out": 68,
+   "cost": 0.004663
+  }
+ },
+ {
+  "id": "12-replace-cashew-vague-no-salt",
+  "rep": 3,
+  "request": "Замініть кеш'ю на щось без солі",
+  "Opus 5": {
+   "pass": true,
+   "fails": [],
+   "ms": 2626,
+   "in": 2144,
+   "out": 72,
+   "cost": 0.01252
+  },
+  "Haiku 4.5": {
+   "pass": false,
+   "fails": [
+    "error: Model returned an invalid items list"
+   ],
+   "ms": 980,
+   "in": 4323,
+   "out": 73,
+   "cost": 0.004688,
+   "raw": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Ch1HFe5W6fsZYbyxxHL7P",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+     {
+      "type": "tool_use",
+      "id": "toolu_01PNkjAbJq3UCx827CwzTZxV",
+      "name": "extract_search_queries",
+      "input": {
+       "items": [
+        {
+         "type": "replace",
+         "query": "горішки без солі",
+         "quantity": 1,
+         "target": "кеш'ю",
+         "selector": null
+        }
+       ]
+      },
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "container": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+     "input_tokens": 4323,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 73,
+     "service_tier": "standard",
+     "inference_geo": "not_available",
+     "speed": "standard"
+    },
+    "diagnostics": null
+   }
+  }
+ },
+ {
+  "id": "12-replace-cashew-vague-no-salt",
+  "rep": 4,
+  "request": "Замініть кеш'ю на щось без солі",
+  "Opus 5": {
+   "pass": true,
+   "fails": [],
+   "ms": 3812,
+   "in": 2144,
+   "out": 72,
+   "cost": 0.01252
+  },
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 829,
+   "in": 4323,
+   "out": 65,
+   "cost": 0.004648
+  }
+ },
+ {
+  "id": "12-replace-cashew-vague-no-salt",
+  "rep": 5,
+  "request": "Замініть кеш'ю на щось без солі",
+  "Opus 5": {
+   "pass": true,
+   "fails": [],
+   "ms": 2712,
+   "in": 2144,
+   "out": 72,
+   "cost": 0.01252
+  },
+  "Haiku 4.5": {
+   "pass": false,
+   "fails": [
+    "error: Model returned an invalid items list"
+   ],
+   "ms": 901,
+   "in": 4323,
+   "out": 73,
+   "cost": 0.004688,
+   "raw": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Ch1HGFYxBwZV4c2zfivC9",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+     {
+      "type": "tool_use",
+      "id": "toolu_01Cz9HuTUEAUrGyGXGXfQYXE",
+      "name": "extract_search_queries",
+      "input": {
+       "items": [
+        {
+         "type": "replace",
+         "query": "горішки без солі",
+         "quantity": 1,
+         "target": "кеш'ю",
+         "selector": null
+        }
+       ]
+      },
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "container": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+     "input_tokens": 4323,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 73,
+     "service_tier": "standard",
+     "inference_geo": "not_available",
+     "speed": "standard"
+    },
+    "diagnostics": null
+   }
+  }
+ },
+ {
+  "id": "12-replace-cashew-vague-no-salt",
+  "rep": 6,
+  "request": "Замініть кеш'ю на щось без солі",
+  "Opus 5": {
+   "pass": true,
+   "fails": [],
+   "ms": 2553,
+   "in": 2144,
+   "out": 72,
+   "cost": 0.01252
+  },
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 929,
+   "in": 4323,
+   "out": 65,
+   "cost": 0.004648
+  }
+ },
+ {
+  "id": "12-replace-cashew-vague-no-salt",
+  "rep": 7,
+  "request": "Замініть кеш'ю на щось без солі",
+  "Opus 5": {
+   "pass": true,
+   "fails": [],
+   "ms": 2576,
+   "in": 2144,
+   "out": 72,
+   "cost": 0.01252
+  },
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 934,
+   "in": 4323,
+   "out": 68,
+   "cost": 0.004663
+  }
+ },
+ {
+  "id": "12-replace-cashew-vague-no-salt",
+  "rep": 8,
+  "request": "Замініть кеш'ю на щось без солі",
+  "Opus 5": {
+   "pass": true,
+   "fails": [],
+   "ms": 2591,
+   "in": 2144,
+   "out": 72,
+   "cost": 0.01252
+  },
+  "Haiku 4.5": {
+   "pass": true,
+   "fails": [],
+   "ms": 954,
+   "in": 4323,
+   "out": 68,
+   "cost": 0.004663
+  }
+ },
+ {
+  "id": "12-replace-cashew-vague-no-salt",
+  "rep": 9,
+  "request": "Замініть кеш'ю на щось без солі",
+  "Opus 5": {
+   "pass": true,
+   "fails": [],
+   "ms": 2588,
+   "in": 2144,
+   "out": 72,
+   "cost": 0.01252
+  },
+  "Haiku 4.5": {
+   "pass": false,
+   "fails": [
+    "error: Model returned an invalid items list"
+   ],
+   "ms": 919,
+   "in": 4323,
+   "out": 73,
+   "cost": 0.004688,
+   "raw": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Ch1HHHYnnhQXNxdHgKKw9",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+     {
+      "type": "tool_use",
+      "id": "toolu_01Pw93pUEeaooAb2NDXbSq6y",
+      "name": "extract_search_queries",
+      "input": {
+       "items": [
+        {
+         "type": "replace",
+         "query": "горішки без солі",
+         "quantity": 1,
+         "target": "кеш'ю",
+         "selector": null
+        }
+       ]
+      },
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "container": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+     "input_tokens": 4323,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 73,
+     "service_tier": "standard",
+     "inference_geo": "not_available",
+     "speed": "standard"
+    },
+    "diagnostics": null
+   }
+  }
+ },
+ {
+  "id": "12-replace-cashew-vague-no-salt",
+  "rep": 10,
+  "request": "Замініть кеш'ю на щось без солі",
+  "Opus 5": {
+   "pass": true,
+   "fails": [],
+   "ms": 2635,
+   "in": 2144,
+   "out": 72,
+   "cost": 0.01252
+  },
+  "Haiku 4.5": {
+   "pass": false,
+   "fails": [
+    "error: Model returned an invalid items list"
+   ],
+   "ms": 949,
+   "in": 4323,
+   "out": 73,
+   "cost": 0.004688,
+   "raw": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Ch1HHYj6DULxH7yns5Fha",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+     {
+      "type": "tool_use",
+      "id": "toolu_01UbnZwSTXZAvQj8beBRmryo",
+      "name": "extract_search_queries",
+      "input": {
+       "items": [
+        {
+         "type": "replace",
+         "query": "горішки без солі",
+         "quantity": 1,
+         "target": "кеш'ю",
+         "selector": null
+        }
+       ]
+      },
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "container": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+     "input_tokens": 4323,
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+     },
+     "output_tokens": 73,
+     "service_tier": "standard",
+     "inference_geo": "not_available",
+     "speed": "standard"
+    },
+    "diagnostics": null
+   }
+  }
+ }
+]
