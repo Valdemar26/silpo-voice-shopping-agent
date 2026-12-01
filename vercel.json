@@ -1,5 +1,6 @@
 {
   "rewrites": [
+    { "source":  "/api/py/:path*", "destination": "https://silpo-voice-shopping-agent-production.up.railway.app/api/py/:path*" },
     { "source": "/api/:path*", "destination": "/api/:path*" },
     { "source": "/((?!api/).*)", "destination": "/index.html" }
   ]
